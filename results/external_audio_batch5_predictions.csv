@@ -1,0 +1,11 @@
+filename,expected_label,predicted_label,correct,confidence,duration_seconds,segments
+Door_knock.ogg,door_wood_knock,water_drops,False,0.42597663402557373,6.24325,2
+Clock_tick.ogg,clock_tick,clock_tick,True,0.617709219455719,59.951,23
+Rain.ogg,rain,rain,True,0.7510923743247986,10.3314375,4
+Dog.ogg,dog,dog,True,0.9010962247848511,17.7400625,7
+Cat.ogg,cat,cat,True,0.9187189936637878,59.6636875,23
+Cow.ogg,cow,cow,True,0.9999724626541138,3.768,1
+Frog.oga,frog,frog,True,0.9997530579566956,4.367875,1
+Keyboard.ogg,keyboard_typing,keyboard_typing,True,0.9840235710144043,83.7224375,33
+Washing_machine.ogg,washing_machine,washing_machine,True,0.9861823916435242,7.862875,3
+Helicopter.ogg,helicopter,engine,False,0.6174338459968567,27.237,10

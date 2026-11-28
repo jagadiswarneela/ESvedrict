@@ -1,0 +1,8 @@
+filename,duration_seconds,peak,rms,near_silence_percent,quality_flag
+Chainsaw.ogg,34.61,0.2147,0.0169,44.47,REVIEW
+Churchbells.ogg,48.2,1.0527,0.1577,2.95,OK
+Glass.wav,1.49,1.2047,0.0237,79.5,OK
+Rooster.ogg,3.84,0.9919,0.2103,49.42,OK
+Sheep.ogg,8.19,1.199,0.1625,5.21,OK
+Thunder.ogg,18.42,1.422,0.1939,2.83,OK
+Train.wav,154.21,1.3357,0.2209,6.26,OK

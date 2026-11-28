@@ -1,0 +1,2 @@
+filename,expected_label,predicted_label,correct,confidence,duration_seconds,segments
+Cough_1.wav,coughing,coughing,True,0.95540375,20.871875,8

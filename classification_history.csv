@@ -1,0 +1,9 @@
+Time,File,Prediction,Confidence
+16:14:55,Typing_-_Model_F_122_1984.wav,keyboard_typing,100.00%
+16:19:41,Single_Cow_Moo.wav,cow,100.00%
+16:20:04,audio.wav,coughing,100.00%
+16:20:04,audio.wav,coughing,100.00%
+16:20:26,audio.wav,cat,98.98%
+16:21:12,audio.wav,drinking_sipping,93.60%
+16:21:35,audio.wav,door_wood_creaks,23.89%
+16:22:02,audio.wav,frog,47.41%

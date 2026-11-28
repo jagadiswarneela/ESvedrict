@@ -1,0 +1,6 @@
+filename,duration_seconds,segments,predicted_label,confidence
+5_cylinder_engine_sound.wav,32.6,13,engine,0.7738
+A_dog_making_noises_and_barking.wav,14.05,5,dog,0.6672
+Birds_chirping_in_a_garden.wav,208.65,83,chirping_birds,0.9295
+Door_knocker_audio.wav,1.47,1,door_wood_knock,0.6596
+Rain.wav,10.33,4,rain,0.7522

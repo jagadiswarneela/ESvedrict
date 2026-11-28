@@ -1,0 +1,15 @@
+# Audio configuration
+
+SAMPLE_RATE = 22050
+
+DURATION_SECONDS = 5
+
+N_SAMPLES = SAMPLE_RATE * DURATION_SECONDS
+
+# Feature extraction settings
+
+N_MFCC = 40
+
+N_FFT = 2048
+
+HOP_LENGTH = 512

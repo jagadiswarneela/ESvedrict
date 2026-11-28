@@ -1,0 +1,21 @@
+{
+    "baseline_accuracy_mean": 0.5665,
+    "baseline_accuracy_std": 0.02466019059131539,
+    "augmented_accuracy_mean": 0.5710000000000001,
+    "augmented_accuracy_std": 0.035645827245275145,
+    "accuracy_delta_mean": 0.004499999999999993,
+    "accuracy_delta_std": 0.0252116044709574,
+    "baseline_macro_f1_mean": 0.5572024621518981,
+    "baseline_macro_f1_std": 0.02621926361406373,
+    "augmented_macro_f1_mean": 0.5613215254134598,
+    "augmented_macro_f1_std": 0.03314650928312281,
+    "macro_f1_delta_mean": 0.00411906326156164,
+    "macro_f1_delta_std": 0.028608973225037616,
+    "augmentation": "gain_shift_noise_v1",
+    "mean_original_training_samples": 1600.0,
+    "mean_purged_samples": 1.8,
+    "mean_final_training_samples": 1598.2,
+    "total_purged_training_samples": 9,
+    "mean_test_samples": 400.0,
+    "evaluation": "Five predefined ESC-50 folds; training samples sharing source IDs with the test fold are purged; augmented versions of retained training samples only; original audio used for testing."
+}

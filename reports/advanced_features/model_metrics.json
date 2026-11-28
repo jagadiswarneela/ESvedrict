@@ -1,0 +1,54 @@
+{
+    "feature_set": "Advanced acoustic features",
+    "feature_dimensions": 288,
+    "samples": 2000,
+    "evaluation": "Five predefined ESC-50 folds",
+    "best_model_by_mean_macro_f1": "Logistic Regression",
+    "model_comparison": [
+        {
+            "model": "Logistic Regression",
+            "accuracy_mean": 0.5675,
+            "accuracy_std": 0.023979157616563582,
+            "macro_precision_mean": 0.58366321652204,
+            "macro_precision_std": 0.02297446720846214,
+            "macro_recall_mean": 0.5675,
+            "macro_recall_std": 0.023979157616563582,
+            "macro_f1_mean": 0.5585685972895502,
+            "macro_f1_std": 0.025187390978313545,
+            "fit_seconds_mean": 1.0419182999990881,
+            "fit_seconds_std": 0.879774028701959,
+            "predict_seconds_mean": 0.0009429399855434894,
+            "predict_seconds_std": 0.00012279416131555414
+        },
+        {
+            "model": "Random Forest",
+            "accuracy_mean": 0.5585000000000001,
+            "accuracy_std": 0.018165902124584965,
+            "macro_precision_mean": 0.5682002081337995,
+            "macro_precision_std": 0.02367440857130933,
+            "macro_recall_mean": 0.5585000000000001,
+            "macro_recall_std": 0.018165902124584965,
+            "macro_f1_mean": 0.5315177154851352,
+            "macro_f1_std": 0.01584626176234441,
+            "fit_seconds_mean": 0.9791474600089713,
+            "fit_seconds_std": 0.0381670364690725,
+            "predict_seconds_mean": 0.058369300025515256,
+            "predict_seconds_std": 0.00018762945190636284
+        },
+        {
+            "model": "Support Vector Machine",
+            "accuracy_mean": 0.512,
+            "accuracy_std": 0.028361505601783552,
+            "macro_precision_mean": 0.5216082285619438,
+            "macro_precision_std": 0.0445016157031367,
+            "macro_recall_mean": 0.512,
+            "macro_recall_std": 0.028361505601783552,
+            "macro_f1_mean": 0.49101851413392117,
+            "macro_f1_std": 0.031478992044395984,
+            "fit_seconds_mean": 0.21908356002531945,
+            "fit_seconds_std": 0.009757854774465035,
+            "predict_seconds_mean": 0.07564907998312265,
+            "predict_seconds_std": 0.002723566084228952
+        }
+    ]
+}

@@ -1,0 +1,2 @@
+batch,total_recordings,correct,incorrect,accuracy,mean_confidence
+5,10,8,2,0.8,0.8201958775520325

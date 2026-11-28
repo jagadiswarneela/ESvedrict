@@ -1,0 +1,5 @@
+filename,expected_label,predicted_label,correct,confidence,duration_seconds,segments
+Chainsaw.ogg,chainsaw,breathing,False,0.21320058405399323,34.61225,13
+Glass.wav,glass_breaking,mouse_click,False,0.27252593636512756,1.4860625,1
+Thunder.ogg,thunder,rain,False,0.7999330759048462,18.4163125,7
+Train.wav,train,car_horn,False,0.40007293224334717,154.214,61

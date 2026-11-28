@@ -1,0 +1,28 @@
+{
+    "outer_accuracy_mean": 0.5675,
+    "outer_accuracy_std": 0.02979093821953249,
+    "outer_macro_precision_mean": 0.5821582460539118,
+    "outer_macro_precision_std": 0.025423629012373185,
+    "outer_macro_recall_mean": 0.5675,
+    "outer_macro_recall_std": 0.02979093821953249,
+    "outer_macro_f1_mean": 0.5560798260711385,
+    "outer_macro_f1_std": 0.029042331363331605,
+    "tuning_seconds_mean": 3.377895019995049,
+    "tuning_seconds_std": 2.838366765678418,
+    "selected_C_by_fold": [
+        0.1,
+        1.0,
+        0.1,
+        0.1,
+        0.1
+    ],
+    "evaluation": "Nested cross-validation: 5 outer ESC-50 folds and 4 inner grouped stratified folds",
+    "parameter_grid": [
+        0.001,
+        0.01,
+        0.1,
+        1,
+        10,
+        100
+    ]
+}

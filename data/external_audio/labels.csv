@@ -1,0 +1,6 @@
+filename,expected_label,match_type
+5_cylinder_engine_sound.wav,engine,exact
+A_dog_making_noises_and_barking.wav,dog,exact
+Birds_chirping_in_a_garden.wav,chirping_birds,exact
+Door_knocker_audio.wav,door_wood_knock,approximate
+Rain.wav,rain,exact

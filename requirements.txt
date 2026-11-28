@@ -1,0 +1,11 @@
+numpy
+pandas
+librosa
+soundfile
+scipy
+scikit-learn
+matplotlib
+plotly
+streamlit
+joblib
+pytest

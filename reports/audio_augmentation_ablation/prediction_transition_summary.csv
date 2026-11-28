@@ -1,0 +1,5 @@
+transition,recording_count
+Both correct,1029
+Both wrong,742
+Corrected by Time Shift,125
+Introduced by Time Shift,104

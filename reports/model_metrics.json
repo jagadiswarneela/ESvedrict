@@ -1,0 +1,54 @@
+{
+    "evaluation": "Five predefined ESC-50 folds",
+    "samples": 2000,
+    "features_per_sample": 90,
+    "classes": 50,
+    "best_model_by_mean_macro_f1": "Random Forest",
+    "model_comparison": [
+        {
+            "model": "Logistic Regression",
+            "accuracy_mean": 0.4755,
+            "accuracy_std": 0.026244046944021417,
+            "macro_precision_mean": 0.4916845285433521,
+            "macro_precision_std": 0.018364135314958414,
+            "macro_recall_mean": 0.4755,
+            "macro_recall_std": 0.026244046944021417,
+            "macro_f1_mean": 0.46495255959338067,
+            "macro_f1_std": 0.021720257074192097,
+            "fit_seconds_mean": 0.21914627999067307,
+            "fit_seconds_std": 0.008424887240062124,
+            "predict_seconds_mean": 0.0006684999912977219,
+            "predict_seconds_std": 8.256694279270273e-05
+        },
+        {
+            "model": "Random Forest",
+            "accuracy_mean": 0.506,
+            "accuracy_std": 0.02261083810919002,
+            "macro_precision_mean": 0.5176169583323453,
+            "macro_precision_std": 0.04305879840226027,
+            "macro_recall_mean": 0.506,
+            "macro_recall_std": 0.02261083810919002,
+            "macro_f1_mean": 0.48141706753466706,
+            "macro_f1_std": 0.02318416595750247,
+            "fit_seconds_mean": 0.6607060800073669,
+            "fit_seconds_std": 0.02054854610589096,
+            "predict_seconds_mean": 0.06123947999440134,
+            "predict_seconds_std": 0.009044826748622526
+        },
+        {
+            "model": "Support Vector Machine",
+            "accuracy_mean": 0.4875,
+            "accuracy_std": 0.03473110997362451,
+            "macro_precision_mean": 0.49643445735551,
+            "macro_precision_std": 0.04767841084127494,
+            "macro_recall_mean": 0.4875,
+            "macro_recall_std": 0.03473110997362451,
+            "macro_f1_mean": 0.4659804296526814,
+            "macro_f1_std": 0.036897860380888055,
+            "fit_seconds_mean": 0.12794666001573204,
+            "fit_seconds_std": 0.004197683896406379,
+            "predict_seconds_mean": 0.05193717998918146,
+            "predict_seconds_std": 0.0010142465199223176
+        }
+    ]
+}

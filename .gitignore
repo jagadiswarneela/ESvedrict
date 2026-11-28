@@ -1,0 +1,9 @@
+﻿@(
+.venv-yamnet/
+data/raw/
+*.zip
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+)
